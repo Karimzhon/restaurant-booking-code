@@ -1,0 +1,137 @@
+@import "@fontsource/inter";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+
+:root {
+  --sans: Inter, sans-serif;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+html.light-theme {
+  color-scheme: light;
+  --text: #1B1B1D;
+  --bg: #fff;
+  --bg-header: #1B1B1D14;
+  --border: #e5e4e7;
+  --filter-button: #1B1B1D0A;
+  --filter-button-active: #007AFF;
+  --filter-text: #1B1B1DA3;
+  --time-color: #1B1B1D7A;
+  --card-order-bg: #7FD7CC29;
+  --card-order-border: #7FD7CC;
+  --card-banket-bg: #B348F729;
+  --card-banket-border: #B348F7;
+  --card-new-bg: #FFFFFF1F;
+  --card-bill-bg: #4AC99B52;
+  --card-waiting-bg: #0097FD1A;
+  --card-live-bg: #0097FD29;
+  --card-live-border: #007AFF;
+  --card-reservation-bg: #FF704329;
+  --card-reservation-border: #FF7043;
+  --card-cancel-bg: #0000001f;
+}
+
+html.dark-theme {
+  color-scheme: dark;
+  --text: #ffffff;
+  --bg: #1B1B1D;
+  --bg-header: #FFFFFF14;
+  --border: #FFFFFF29;
+  --filter-button: #FFFFFF0A;
+  --filter-button-active: #007AFF;
+  --filter-text: #FFFFFFA3;
+  --time-color: #FFFFFF7A;
+  --card-order-bg: #7FD7CC29;
+  --card-order-border: #7FD7CC;
+  --card-banket-bg: #B348F729;
+  --card-banket-border: #B348F7;
+  --card-new-bg: #FFFFFF1F;
+  --card-bill-bg: #4AC99B52;
+  --card-waiting-bg: #0097FD1A;
+  --card-live-bg: #0097FD29;
+  --card-live-border: #007AFF;
+  --card-reservation-bg: #FF704329;
+  --card-reservation-border: #FF7043;
+  --card-cancel-bg: #FFFFFF1f;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  width: 100%;
+  max-width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+@media (min-width: 576px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@media (min-width: 992px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6
+{
+  margin: 0;
+}
+
+.page-title {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 28px;
+  color: var(--text);
+  margin-bottom: 16px;
+}
